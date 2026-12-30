@@ -2,6 +2,11 @@
 
 ## 中文
 
+### 下载
+- **直接下载完整头像包（推荐，含 197 张真实 JPG + `preview.html`）**：[botface-1.0.0-avatars.zip](https://github.com/phphe/botface/releases/download/v1.0.0/botface-1.0.0-avatars.zip)（解压后即可离线使用，无需 Git LFS）。
+- Release 页面：[github.com/phphe/botface/releases](https://github.com/phphe/botface/releases)。
+- 注意：GitHub 自动生成的 `Source code (zip)` 中 JPG 仅为 Git LFS 指针文本，**不含真实图片**，请下载上方完整头像包；或使用 Git 克隆（本机已装 `git-lfs` 时会自动拉取真图）：`git clone https://github.com/phphe/botface.git`。
+
 ### 用途
 为群聊机器人区分身份准备的 AI 生成人物头像合集（日漫、国漫、LLM 娘、布袋戏等风格）。所有角色均为 AI 原创生成，画风仅作风格参考，非任何原作官方素材；设计上强调在 **50×50 像素**小尺寸下仍有辨识度（高对比纯色背景、鲜明的发型/冠饰剪影与配色差异）。
 
@@ -34,6 +39,11 @@
 ---
 
 ## English
+
+### Download
+- **Direct download — full avatar bundle (recommended, 197 real JPGs + `preview.html`)**: [botface-1.0.0-avatars.zip](https://github.com/phphe/botface/releases/download/v1.0.0/botface-1.0.0-avatars.zip) (ready to use offline, no Git LFS required).
+- Releases page: [github.com/phphe/botface/releases](https://github.com/phphe/botface/releases).
+- Note: the auto-generated `Source code (zip)` contains Git LFS pointer text files instead of images — use the full avatar bundle above, or clone the repo (`git clone https://github.com/phphe/botface.git`, with `git-lfs` installed to fetch the actual images automatically).
 
 ### About
 AI-generated character avatars (anime, donghua, LLM-persona and glove-puppetry styles) designed to help tell group-chat bots apart. Every character is an original AI generation referencing general art styles only — not official or canon artwork. Focused on legibility at **50×50 px** via high-contrast solid backgrounds and distinct silhouettes/palettes.
