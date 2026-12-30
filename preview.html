@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>botface preview</title>
+  <style>
+    :root { --size: 50px; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f5f5f7; color: #222; }
+    .toolbar { position: sticky; top: 0; z-index: 10; background: #fff; padding: 10px 16px; border-bottom: 1px solid #ddd; display: flex; gap: 8px; align-items: center; }
+    .toolbar button { padding: 6px 14px; font-size: 14px; border: 1px solid #bbb; background: #fafafa; border-radius: 6px; cursor: pointer; }
+    .toolbar button.active { background: #222; color: #fff; border-color: #222; }
+    main { padding: 16px; }
+    .group { margin-bottom: 24px; }
+    .group h2 { font-size: 16px; margin: 0 0 10px; font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, var(--size)); gap: 8px; justify-content: start; }
+    .grid img { width: var(--size); height: var(--size); display: block; object-fit: cover; background: #fff; }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button type="button" data-size="200">200px</button>
+    <button type="button" data-size="100">100px</button>
+    <button type="button" data-size="75">75px</button>
+    <button type="button" data-size="50" class="active">50px</button>
+    <button type="button" data-size="40">40px</button>
+  </div>
+  <main>
+    <section class="group">
+      <h2>naruto</h2>
+      <div class="grid">
+      <img src="./naruto/1-female.jpg" title="./naruto/1-female.jpg" alt="">
+      <img src="./naruto/2-female.jpg" title="./naruto/2-female.jpg" alt="">
+      <img src="./naruto/3-female.jpg" title="./naruto/3-female.jpg" alt="">
+      <img src="./naruto/4-female.jpg" title="./naruto/4-female.jpg" alt="">
+      <img src="./naruto/5-female.jpg" title="./naruto/5-female.jpg" alt="">
+      <img src="./naruto/6-female.jpg" title="./naruto/6-female.jpg" alt="">
+      <img src="./naruto/7-female.jpg" title="./naruto/7-female.jpg" alt="">
+      <img src="./naruto/8-female.jpg" title="./naruto/8-female.jpg" alt="">
+      <img src="./naruto/9-female.jpg" title="./naruto/9-female.jpg" alt="">
+      <img src="./naruto/10-female.jpg" title="./naruto/10-female.jpg" alt="">
+      <img src="./naruto/11-female.jpg" title="./naruto/11-female.jpg" alt="">
+      <img src="./naruto/12-female.jpg" title="./naruto/12-female.jpg" alt="">
+      <img src="./naruto/13-female.jpg" title="./naruto/13-female.jpg" alt="">
+      <img src="./naruto/14-female.jpg" title="./naruto/14-female.jpg" alt="">
+      <img src="./naruto/15-female.jpg" title="./naruto/15-female.jpg" alt="">
+      <img src="./naruto/16-female.jpg" title="./naruto/16-female.jpg" alt="">
+      <img src="./naruto/17-female.jpg" title="./naruto/17-female.jpg" alt="">
+      <img src="./naruto/18-female.jpg" title="./naruto/18-female.jpg" alt="">
+      <img src="./naruto/19-female.jpg" title="./naruto/19-female.jpg" alt="">
+      <img src="./naruto/20-female.jpg" title="./naruto/20-female.jpg" alt="">
+      <img src="./naruto/21-female.jpg" title="./naruto/21-female.jpg" alt="">
+      <img src="./naruto/22-female.jpg" title="./naruto/22-female.jpg" alt="">
+      <img src="./naruto/23-female.jpg" title="./naruto/23-female.jpg" alt="">
+      <img src="./naruto/24-female.jpg" title="./naruto/24-female.jpg" alt="">
+      <img src="./naruto/1-male.jpg" title="./naruto/1-male.jpg" alt="">
+      <img src="./naruto/2-male.jpg" title="./naruto/2-male.jpg" alt="">
+      <img src="./naruto/3-male.jpg" title="./naruto/3-male.jpg" alt="">
+      <img src="./naruto/4-male.jpg" title="./naruto/4-male.jpg" alt="">
+      <img src="./naruto/5-male.jpg" title="./naruto/5-male.jpg" alt="">
+      <img src="./naruto/6-male.jpg" title="./naruto/6-male.jpg" alt="">
+      <img src="./naruto/7-male.jpg" title="./naruto/7-male.jpg" alt="">
+      <img src="./naruto/8-male.jpg" title="./naruto/8-male.jpg" alt="">
+      <img src="./naruto/9-male.jpg" title="./naruto/9-male.jpg" alt="">
+      <img src="./naruto/10-male.jpg" title="./naruto/10-male.jpg" alt="">
+      </div>
+    </section>
+    <section class="group">
+      <h2>aot</h2>
+      <div class="grid">
+      <img src="./aot/1-female.jpg" title="./aot/1-female.jpg" alt="">
+      <img src="./aot/2-female.jpg" title="./aot/2-female.jpg" alt="">
+      <img src="./aot/3-female.jpg" title="./aot/3-female.jpg" alt="">
+      <img src="./aot/4-female.jpg" title="./aot/4-female.jpg" alt="">
+      <img src="./aot/5-female.jpg" title="./aot/5-female.jpg" alt="">
+      <img src="./aot/6-female.jpg" title="./aot/6-female.jpg" alt="">
+      <img src="./aot/7-female.jpg" title="./aot/7-female.jpg" alt="">
+      <img src="./aot/8-female.jpg" title="./aot/8-female.jpg" alt="">
+      <img src="./aot/1-male.jpg" title="./aot/1-male.jpg" alt="">
+      <img src="./aot/2-male.jpg" title="./aot/2-male.jpg" alt="">
+      <img src="./aot/3-male.jpg" title="./aot/3-male.jpg" alt="">
+      <img src="./aot/4-male.jpg" title="./aot/4-male.jpg" alt="">
+      <img src="./aot/5-male.jpg" title="./aot/5-male.jpg" alt="">
+      <img src="./aot/6-male.jpg" title="./aot/6-male.jpg" alt="">
+      <img src="./aot/7-male.jpg" title="./aot/7-male.jpg" alt="">
+      <img src="./aot/8-male.jpg" title="./aot/8-male.jpg" alt="">
+      <img src="./aot/9-male.jpg" title="./aot/9-male.jpg" alt="">
+      </div>
+    </section>
+    <section class="group">
+      <h2>jjk</h2>
+      <div class="grid">
+      <img src="./jjk/1-female.jpg" title="./jjk/1-female.jpg" alt="">
+      <img src="./jjk/2-female.jpg" title="./jjk/2-female.jpg" alt="">
+      <img src="./jjk/3-female.jpg" title="./jjk/3-female.jpg" alt="">
+      <img src="./jjk/4-female.jpg" title="./jjk/4-female.jpg" alt="">
+      <img src="./jjk/5-female.jpg" title="./jjk/5-female.jpg" alt="">
+      <img src="./jjk/6-female.jpg" title="./jjk/6-female.jpg" alt="">
+      <img src="./jjk/7-female.jpg" title="./jjk/7-female.jpg" alt="">
+      <img src="./jjk/1-male.jpg" title="./jjk/1-male.jpg" alt="">
+      <img src="./jjk/2-male.jpg" title="./jjk/2-male.jpg" alt="">
+      <img src="./jjk/3-male.jpg" title="./jjk/3-male.jpg" alt="">
+      <img src="./jjk/4-male.jpg" title="./jjk/4-male.jpg" alt="">
+      <img src="./jjk/5-male.jpg" title="./jjk/5-male.jpg" alt="">
+      <img src="./jjk/6-male.jpg" title="./jjk/6-male.jpg" alt="">
+      <img src="./jjk/7-male.jpg" title="./jjk/7-male.jpg" alt="">
+      <img src="./jjk/8-male.jpg" title="./jjk/8-male.jpg" alt="">
+      <img src="./jjk/9-male.jpg" title="./jjk/9-male.jpg" alt="">
+      <img src="./jjk/10-male.jpg" title="./jjk/10-male.jpg" alt="">
+      <img src="./jjk/11-male.jpg" title="./jjk/11-male.jpg" alt="">
+      </div>
+    </section>
+    <section class="group">
+      <h2>fanren</h2>
+      <div class="grid">
+      <img src="./fanren/1-female.jpg" title="./fanren/1-female.jpg" alt="">
+      <img src="./fanren/2-female.jpg" title="./fanren/2-female.jpg" alt="">
+      <img src="./fanren/3-female.jpg" title="./fanren/3-female.jpg" alt="">
+      <img src="./fanren/4-female.jpg" title="./fanren/4-female.jpg" alt="">
+      <img src="./fanren/5-female.jpg" title="./fanren/5-female.jpg" alt="">
+      <img src="./fanren/6-female.jpg" title="./fanren/6-female.jpg" alt="">
+      <img src="./fanren/7-female.jpg" title="./fanren/7-female.jpg" alt="">
+      <img src="./fanren/8-female.jpg" title="./fanren/8-female.jpg" alt="">
+      <img src="./fanren/9-female.jpg" title="./fanren/9-female.jpg" alt="">
+      <img src="./fanren/1-male.jpg" title="./fanren/1-male.jpg" alt="">
+      <img src="./fanren/2-male.jpg" title="./fanren/2-male.jpg" alt="">
+      <img src="./fanren/3-male.jpg" title="./fanren/3-male.jpg" alt="">
+      <img src="./fanren/4-male.jpg" title="./fanren/4-male.jpg" alt="">
+      <img src="./fanren/5-male.jpg" title="./fanren/5-male.jpg" alt="">
+      </div>
+    </section>
+    <section class="group">
+      <h2>wushan</h2>
+      <div class="grid">
+      <img src="./wushan/1-female.jpg" title="./wushan/1-female.jpg" alt="">
+      <img src="./wushan/2-female.jpg" title="./wushan/2-female.jpg" alt="">
+      <img src="./wushan/3-female.jpg" title="./wushan/3-female.jpg" alt="">
+      <img src="./wushan/4-female.jpg" title="./wushan/4-female.jpg" alt="">
+      <img src="./wushan/5-female.jpg" title="./wushan/5-female.jpg" alt="">
+      <img src="./wushan/6-female.jpg" title="./wushan/6-female.jpg" alt="">
+      <img src="./wushan/7-female.jpg" title="./wushan/7-female.jpg" alt="">
+      <img src="./wushan/8-female.jpg" title="./wushan/8-female.jpg" alt="">
+      <img src="./wushan/9-female.jpg" title="./wushan/9-female.jpg" alt="">
+      <img src="./wushan/10-female.jpg" title="./wushan/10-female.jpg" alt="">
+      <img src="./wushan/11-female.jpg" title="./wushan/11-female.jpg" alt="">
+      <img src="./wushan/12-female.jpg" title="./wushan/12-female.jpg" alt="">
+      <img src="./wushan/13-female.jpg" title="./wushan/13-female.jpg" alt="">
+      <img src="./wushan/14-female.jpg" title="./wushan/14-female.jpg" alt="">
+      <img src="./wushan/15-female.jpg" title="./wushan/15-female.jpg" alt="">
+      <img src="./wushan/16-female.jpg" title="./wushan/16-female.jpg" alt="">
+      <img src="./wushan/17-female.jpg" title="./wushan/17-female.jpg" alt="">
+      <img src="./wushan/18-female.jpg" title="./wushan/18-female.jpg" alt="">
+      <img src="./wushan/19-female.jpg" title="./wushan/19-female.jpg" alt="">
+      <img src="./wushan/20-female.jpg" title="./wushan/20-female.jpg" alt="">
+      <img src="./wushan/21-female.jpg" title="./wushan/21-female.jpg" alt="">
+      <img src="./wushan/22-female.jpg" title="./wushan/22-female.jpg" alt="">
+      <img src="./wushan/1-male.jpg" title="./wushan/1-male.jpg" alt="">
+      <img src="./wushan/2-male.jpg" title="./wushan/2-male.jpg" alt="">
+      <img src="./wushan/3-male.jpg" title="./wushan/3-male.jpg" alt="">
+      <img src="./wushan/4-male.jpg" title="./wushan/4-male.jpg" alt="">
+      <img src="./wushan/5-male.jpg" title="./wushan/5-male.jpg" alt="">
+      <img src="./wushan/6-male.jpg" title="./wushan/6-male.jpg" alt="">
+      <img src="./wushan/7-male.jpg" title="./wushan/7-male.jpg" alt="">
+      <img src="./wushan/8-male.jpg" title="./wushan/8-male.jpg" alt="">
+      <img src="./wushan/9-male.jpg" title="./wushan/9-male.jpg" alt="">
+      <img src="./wushan/10-male.jpg" title="./wushan/10-male.jpg" alt="">
+      <img src="./wushan/11-male.jpg" title="./wushan/11-male.jpg" alt="">
+      <img src="./wushan/12-male.jpg" title="./wushan/12-male.jpg" alt="">
+      </div>
+    </section>
+    <section class="group">
+      <h2>qinshi</h2>
+      <div class="grid">
+      <img src="./qinshi/1-female.jpg" title="./qinshi/1-female.jpg" alt="">
+      <img src="./qinshi/2-female.jpg" title="./qinshi/2-female.jpg" alt="">
+      <img src="./qinshi/3-female.jpg" title="./qinshi/3-female.jpg" alt="">
+      <img src="./qinshi/4-female.jpg" title="./qinshi/4-female.jpg" alt="">
+      <img src="./qinshi/5-female.jpg" title="./qinshi/5-female.jpg" alt="">
+      <img src="./qinshi/6-female.jpg" title="./qinshi/6-female.jpg" alt="">
+      <img src="./qinshi/7-female.jpg" title="./qinshi/7-female.jpg" alt="">
+      <img src="./qinshi/8-female.jpg" title="./qinshi/8-female.jpg" alt="">
+      <img src="./qinshi/9-female.jpg" title="./qinshi/9-female.jpg" alt="">
+      <img src="./qinshi/1-male.jpg" title="./qinshi/1-male.jpg" alt="">
+      <img src="./qinshi/2-male.jpg" title="./qinshi/2-male.jpg" alt="">
+      <img src="./qinshi/3-male.jpg" title="./qinshi/3-male.jpg" alt="">
+      <img src="./qinshi/4-male.jpg" title="./qinshi/4-male.jpg" alt="">
+      <img src="./qinshi/5-male.jpg" title="./qinshi/5-male.jpg" alt="">
+      <img src="./qinshi/6-male.jpg" title="./qinshi/6-male.jpg" alt="">
+      <img src="./qinshi/7-male.jpg" title="./qinshi/7-male.jpg" alt="">
+      <img src="./qinshi/8-male.jpg" title="./qinshi/8-male.jpg" alt="">
+      </div>
+    </section>
+    <section class="group">
+      <h2>llm</h2>
+      <div class="grid">
+      <img src="./llm/1-female.jpg" title="./llm/1-female.jpg" alt="">
+      <img src="./llm/2-female.jpg" title="./llm/2-female.jpg" alt="">
+      <img src="./llm/3-female.jpg" title="./llm/3-female.jpg" alt="">
+      <img src="./llm/4-female.jpg" title="./llm/4-female.jpg" alt="">
+      <img src="./llm/5-female.jpg" title="./llm/5-female.jpg" alt="">
+      <img src="./llm/6-female.jpg" title="./llm/6-female.jpg" alt="">
+      <img src="./llm/7-female.jpg" title="./llm/7-female.jpg" alt="">
+      <img src="./llm/8-female.jpg" title="./llm/8-female.jpg" alt="">
+      <img src="./llm/9-female.jpg" title="./llm/9-female.jpg" alt="">
+      <img src="./llm/10-female.jpg" title="./llm/10-female.jpg" alt="">
+      <img src="./llm/11-female.jpg" title="./llm/11-female.jpg" alt="">
+      <img src="./llm/12-female.jpg" title="./llm/12-female.jpg" alt="">
+      <img src="./llm/13-female.jpg" title="./llm/13-female.jpg" alt="">
+      <img src="./llm/14-female.jpg" title="./llm/14-female.jpg" alt="">
+      <img src="./llm/15-female.jpg" title="./llm/15-female.jpg" alt="">
+      <img src="./llm/16-female.jpg" title="./llm/16-female.jpg" alt="">
+      <img src="./llm/17-female.jpg" title="./llm/17-female.jpg" alt="">
+      <img src="./llm/18-female.jpg" title="./llm/18-female.jpg" alt="">
+      <img src="./llm/1-female-kid.jpg" title="./llm/1-female-kid.jpg" alt="">
+      <img src="./llm/2-female-kid.jpg" title="./llm/2-female-kid.jpg" alt="">
+      <img src="./llm/3-female-kid.jpg" title="./llm/3-female-kid.jpg" alt="">
+      <img src="./llm/4-female-kid.jpg" title="./llm/4-female-kid.jpg" alt="">
+      <img src="./llm/5-female-kid.jpg" title="./llm/5-female-kid.jpg" alt="">
+      <img src="./llm/6-female-kid.jpg" title="./llm/6-female-kid.jpg" alt="">
+      <img src="./llm/7-female-kid.jpg" title="./llm/7-female-kid.jpg" alt="">
+      <img src="./llm/8-female-kid.jpg" title="./llm/8-female-kid.jpg" alt="">
+      <img src="./llm/9-female-kid.jpg" title="./llm/9-female-kid.jpg" alt="">
+      <img src="./llm/10-female-kid.jpg" title="./llm/10-female-kid.jpg" alt="">
+      <img src="./llm/11-female-kid.jpg" title="./llm/11-female-kid.jpg" alt="">
+      <img src="./llm/12-female-kid.jpg" title="./llm/12-female-kid.jpg" alt="">
+      <img src="./llm/13-female-kid.jpg" title="./llm/13-female-kid.jpg" alt="">
+      <img src="./llm/14-female-kid.jpg" title="./llm/14-female-kid.jpg" alt="">
+      <img src="./llm/15-female-kid.jpg" title="./llm/15-female-kid.jpg" alt="">
+      <img src="./llm/16-female-kid.jpg" title="./llm/16-female-kid.jpg" alt="">
+      <img src="./llm/17-female-kid.jpg" title="./llm/17-female-kid.jpg" alt="">
+      <img src="./llm/18-female-kid.jpg" title="./llm/18-female-kid.jpg" alt="">
+      </div>
+    </section>
+    <section class="group">
+      <h2>pili</h2>
+      <div class="grid">
+      <img src="./pili/1-female.jpg" title="./pili/1-female.jpg" alt="">
+      <img src="./pili/2-female.jpg" title="./pili/2-female.jpg" alt="">
+      <img src="./pili/3-female.jpg" title="./pili/3-female.jpg" alt="">
+      <img src="./pili/4-female.jpg" title="./pili/4-female.jpg" alt="">
+      <img src="./pili/5-female.jpg" title="./pili/5-female.jpg" alt="">
+      <img src="./pili/6-female.jpg" title="./pili/6-female.jpg" alt="">
+      <img src="./pili/7-female.jpg" title="./pili/7-female.jpg" alt="">
+      <img src="./pili/8-female.jpg" title="./pili/8-female.jpg" alt="">
+      <img src="./pili/9-female.jpg" title="./pili/9-female.jpg" alt="">
+      <img src="./pili/10-female.jpg" title="./pili/10-female.jpg" alt="">
+      <img src="./pili/11-female.jpg" title="./pili/11-female.jpg" alt="">
+      <img src="./pili/12-female.jpg" title="./pili/12-female.jpg" alt="">
+      <img src="./pili/13-female.jpg" title="./pili/13-female.jpg" alt="">
+      <img src="./pili/14-female.jpg" title="./pili/14-female.jpg" alt="">
+      <img src="./pili/15-female.jpg" title="./pili/15-female.jpg" alt="">
+      <img src="./pili/16-female.jpg" title="./pili/16-female.jpg" alt="">
+      <img src="./pili/17-female.jpg" title="./pili/17-female.jpg" alt="">
+      <img src="./pili/18-female.jpg" title="./pili/18-female.jpg" alt="">
+      <img src="./pili/1-male.jpg" title="./pili/1-male.jpg" alt="">
+      <img src="./pili/2-male.jpg" title="./pili/2-male.jpg" alt="">
+      <img src="./pili/3-male.jpg" title="./pili/3-male.jpg" alt="">
+      <img src="./pili/4-male.jpg" title="./pili/4-male.jpg" alt="">
+      <img src="./pili/5-male.jpg" title="./pili/5-male.jpg" alt="">
+      <img src="./pili/6-male.jpg" title="./pili/6-male.jpg" alt="">
+      <img src="./pili/7-male.jpg" title="./pili/7-male.jpg" alt="">
+      <img src="./pili/8-male.jpg" title="./pili/8-male.jpg" alt="">
+      <img src="./pili/9-male.jpg" title="./pili/9-male.jpg" alt="">
+      </div>
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll('.toolbar button').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.documentElement.style.setProperty('--size', btn.dataset.size + 'px');
+        document.querySelectorAll('.toolbar button').forEach(function (b) { b.classList.toggle('active', b === btn); });
+      });
+    });
+  </script>
+</body>
+</html>
