@@ -3,7 +3,7 @@
 ## 中文
 
 ### 下载
-- **直接下载完整头像包（推荐，含 197 张真实 JPG + `preview.html`）**：[botface-1.0.1-avatars.zip](https://github.com/phphe/botface/releases/download/v1.0.1/botface-1.0.1-avatars.zip)（解压后即可离线使用，无需 Git LFS）。
+- **直接下载完整头像包（推荐，含 197 张真实 JPG + `preview.html`）**：[botface-1.0.2-avatars.zip](https://github.com/phphe/botface/releases/download/v1.0.2/botface-1.0.2-avatars.zip)（解压后即可离线使用，无需 Git LFS）。
 - Release 页面：[github.com/phphe/botface/releases](https://github.com/phphe/botface/releases)。
 - 注意：GitHub 自动生成的 `Source code (zip)` 中 JPG 仅为 Git LFS 指针文本，**不含真实图片**，请下载上方完整头像包；或使用 Git 克隆（本机已装 `git-lfs` 时会自动拉取真图）：`git clone https://github.com/phphe/botface.git`。
 
@@ -18,7 +18,7 @@
 ### 尺寸与命名
 - 格式尺寸：**256×256 JPG**（压缩），使用 **Git LFS** 存储。
 - 两层路径：`./<风格目录>/<编号>-<性别>.jpg`。编号为 **3 位数字**：首位 `0` 代表女性、`1` 代表男性，后两位为序号（同目录同性别内从 `01` 开始递增）；性别为 `female` 或 `male`。例如 `./naruto/001-female.jpg`（女性第 1 张）、`./naruto/101-male.jpg`（男性第 1 张）。
-- 儿童版在性别后加 `-kid` 后缀，例如 `./llm/001-female-kid.jpg`。
+- 儿童版放在独立目录 `llm-kid`，文件名在性别后加 `-kid` 后缀，例如 `./llm-kid/001-female-kid.jpg`。
 
 ### 风格目录（共 197 张）
 | 目录 | 风格 | 数量（女 / 男） |
@@ -29,7 +29,8 @@
 | `fanren` | 凡人修仙传（修仙国漫）风 | 14（9 / 5） |
 | `wushan` | 雾山五行风为主（含少量原创 bot 拟人头像） | 34（22 / 12） |
 | `qinshi` | 秦时明月风 | 17（9 / 8） |
-| `llm` | 原创 LLM / AI 助手拟人娘（含 18 张 `-kid` 儿童版，均计入女性） | 36（36 / 0） |
+| `llm` | 原创 LLM / AI 助手拟人娘 | 18（18 / 0） |
+| `llm-kid` | 原创 LLM / AI 助手拟人娘（`-kid` 儿童版） | 18（18 / 0） |
 | `pili` | 霹雳布袋戏偶风 | 27（18 / 9） |
 
 ### 许可与免责
@@ -41,7 +42,7 @@
 ## English
 
 ### Download
-- **Direct download — full avatar bundle (recommended, 197 real JPGs + `preview.html`)**: [botface-1.0.1-avatars.zip](https://github.com/phphe/botface/releases/download/v1.0.1/botface-1.0.1-avatars.zip) (ready to use offline, no Git LFS required).
+- **Direct download — full avatar bundle (recommended, 197 real JPGs + `preview.html`)**: [botface-1.0.2-avatars.zip](https://github.com/phphe/botface/releases/download/v1.0.2/botface-1.0.2-avatars.zip) (ready to use offline, no Git LFS required).
 - Releases page: [github.com/phphe/botface/releases](https://github.com/phphe/botface/releases).
 - Note: the auto-generated `Source code (zip)` contains Git LFS pointer text files instead of images — use the full avatar bundle above, or clone the repo (`git clone https://github.com/phphe/botface.git`, with `git-lfs` installed to fetch the actual images automatically).
 
@@ -56,7 +57,7 @@ AI-generated character avatars (anime, donghua, LLM-persona and glove-puppetry s
 ### Size & Naming
 - Format: **256×256 JPG** (compressed), tracked with **Git LFS**.
 - Two-level paths: `./<style>/<code>-<gender>.jpg`. `<code>` is a **3-digit number**: leading digit `0` = female, `1` = male; last two digits are the sequential index (starting at `01` per directory and gender); `<gender>` is `female` or `male`. E.g. `./naruto/001-female.jpg` (female #1) and `./naruto/101-male.jpg` (male #1).
-- Child versions append `-kid` after gender, e.g. `./llm/001-female-kid.jpg`.
+- Child versions live in `llm-kid` and append `-kid` after gender, e.g. `./llm-kid/001-female-kid.jpg`.
 
 ### Style Directories (197 images total)
 | Directory | Style | Count (Female / Male) |
@@ -67,7 +68,8 @@ AI-generated character avatars (anime, donghua, LLM-persona and glove-puppetry s
 | `fanren` | Mortal cultivation donghua-inspired (Fanren) | 14 (9 / 5) |
 | `wushan` | Mostly Wushan Five Elements-inspired (+ a few original bot personas) | 34 (22 / 12) |
 | `qinshi` | The Legend of Qin-inspired | 17 (9 / 8) |
-| `llm` | Original LLM / AI-assistant personas (incl. 18 `-kid` child versions, counted in female) | 36 (36 / 0) |
+| `llm` | Original LLM / AI-assistant personas | 18 (18 / 0) |
+| `llm-kid` | Original LLM / AI-assistant personas (`-kid` child versions) | 18 (18 / 0) |
 | `pili` | Pili glove-puppetry style | 27 (18 / 9) |
 
 ### License & Disclaimer
